@@ -1,6 +1,6 @@
 # Termux Native Hyprland Dotfiles
 
-A minimal monochrome Hyprland setup for native Termux x11.
+A minimal monochrome Hyprland setup for native Termux x11, Fresh blurred window and smooth animation with key binding.
 
 ## Screenshots
 ![](screenshot/Screenshot_2026-12-16_19-35-04.jpg)
