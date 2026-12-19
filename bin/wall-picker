@@ -1,0 +1,22 @@
+#!/data/data/com.termux/files/usr/bin/bash
+
+WALL_DIR="$HOME/Pictures"
+
+mapfile -t IMAGES < <(find "$WALL_DIR" -type f \( -iname "*.jpg" -o -iname "*.jpeg" -o -iname "*.png" -o -iname "*.webp" \) | sort)
+[ ${#IMAGES[@]} -eq 0 ] && exit 1
+
+INDEX=$(for img in "${IMAGES[@]}"; do
+    echo -en "$(basename "$img")\0icon\x1f$img\n"
+done | rofi -dmenu -i -show-icons -format i -p "Wallpaper" \
+    -theme-str 'listview { columns: 3; lines: 2; } element { orientation: vertical; padding: 8px; } element-icon { size: 120px; } element-text { horizontal-align: 0.5; }')
+
+[ -z "$INDEX" ] && exit 0
+
+SELECTED_IMG="${IMAGES[$INDEX]}"
+
+# Simpan pilihan terakhir agar otomatis dimuat saat Hyprland restart
+echo "$SELECTED_IMG" > ~/.cache/last_wallpaper
+
+# Terapkan menggunakan swaybg
+pkill -9 swaybg 2>/dev/null
+swaybg -i "$SELECTED_IMG" -m fill &

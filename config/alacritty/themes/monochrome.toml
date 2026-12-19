@@ -1,0 +1,33 @@
+# ~/.config/alacritty/themes/monochrome.toml
+
+[colors.primary]
+background = '#0a0a0a' # Hitam pekat sedikit lembut (agar teks putih tidak silau)
+foreground = '#e5e5e5' # Putih bersih untuk teks utama
+
+[colors.cursor]
+text = '#0a0a0a'
+cursor = '#ffffff'
+
+[colors.selection]
+text = '#0a0a0a'
+background = '#d4d4d4'
+
+[colors.normal]
+black   = '#171717'
+red     = '#a3a3a3' # Abu-abu terang (pengganti merah error agar tetap monokrom)
+green   = '#d4d4d4' # Putih keabuan
+yellow  = '#b5b5b5'
+blue    = '#8e8e8e' # Abu-abu sedang (untuk folder/direktori)
+magenta = '#c4c4c4'
+cyan    = '#9e9e9e'
+white   = '#e5e5e5'
+
+[colors.bright]
+black   = '#525252' # Abu-abu gelap (untuk komentar/autosuggestion)
+red     = '#d4d4d4'
+green   = '#ffffff'
+yellow  = '#e5e5e5'
+blue    = '#a3a3a3'
+magenta = '#d4d4d4'
+cyan    = '#bfbfbf'
+white   = '#ffffff'
