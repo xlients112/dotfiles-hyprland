@@ -3,8 +3,8 @@
 A minimal monochrome Hyprland setup for native Termux x11.
 
 ## Screenshots
-![](screenshot/1.png)
-![](screenshot/2.png)
+![](screenshot/Screenshot_2026-12-16_19-35-04.jpg)
+![](screenshot/screenshot_9394939493493949.png)
 
 ---
 
