@@ -11,6 +11,7 @@ A minimal monochrome Hyprland setup for native Termux x11.
 ## Packages
 
 - Unofficial (Termux:X11): `hyprland`, `aquamarine`
+[hyprland-termux](https://github.com/xlients112/hyprland-termux)
 - Required: `alacritty`, `quickshell`, `swaybg`, `ffmpeg`, `rofi`, `zenity`
 - Optional: `mpv`, `pcmanfm`, `jq`, `python`
 
