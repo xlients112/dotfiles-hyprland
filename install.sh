@@ -124,10 +124,18 @@ install_bin() {
 }
 
 install_pictures() {
-  if [[ -d "$DOTFILES_DIR/Pictures/wallpapers" ]]; then
-    backup_and_link "$DOTFILES_DIR/Pictures/wallpapers" "$PICTURES_DIR/wallpapers"
+  local src="$DOTFILES_DIR/Pictures/wallpapers"
+  local dst="$PICTURES_DIR/wallpapers"
+
+  if [[ -d "$src" ]]; then
+    mkdir -p "$dst"
+    mv "$src/"* "$dst/" 2>/dev/null || true
+    log "Wallpaper dipindahkan ke $dst"
+  else
+    warn "Folder wallpaper tidak ditemukan: $src"
   fi
 }
+
 
 install_fonts() {
   log "Menyalin font dari config/clean..."
