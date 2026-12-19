@@ -3,7 +3,7 @@ set -euo pipefail
 
 DOTFILES_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 CONFIG_DIR="${XDG_CONFIG_HOME:-$HOME/.config}"
-BIN_DIR="$HOME/bin"
+BIN_DIR="$HOME/.local/bin"
 PICTURES_DIR="$HOME/Pictures"
 FONT_DIR="$HOME/.local/share/fonts"
 BACKUP_DIR="$HOME/.dotfiles-backup/$(date +%Y%m%d-%H%M%S)"
